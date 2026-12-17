@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أريـن الغامـدي · Interior Design Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Anton&family=Prata&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e2e0da;--card:#e2e0da;--ink:#3e2128;--pri:#3e2128;--dark:#3e2128;--acc:#b4c1ce;--soft:#b4c1ce;--acct:#3e2128;color-scheme:light}
+:root[data-theme=dark]{--bg:#3e2128;--card:#3e2128;--ink:#e2e0da;--pri:#e2e0da;--soft:#3e2128;--acct:#b4c1ce;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:18px/1.8 Prata,Amiri,serif;overflow-x:hidden}
+h1,h2,h3,.name{font-family:Prata,Amiri,serif;line-height:1.35}h2{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:24px}h3{color:var(--pri);margin-bottom:10px}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}ul{padding-inline-start:20px}button{font:inherit;cursor:pointer}
+.wrap{max-width:1160px;margin:auto;padding:0 max(18px,env(safe-area-inset-left)) 0 max(18px,env(safe-area-inset-right))}section{padding:56px 0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:env(safe-area-inset-top)}
+header .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto}.brand img{height:54px}.brand .l,:root[data-theme=dark] .brand .d{display:none}:root[data-theme=dark] .brand .l{display:block}.cv{display:block;width:100%;height:auto;border-radius:28px;margin-top:14px}
+#theme{border:0;background:var(--soft);color:var(--ink);width:38px;height:38px;border-radius:50%}
+.btn{display:inline-block;padding:10px 24px;border-radius:30px;background:var(--acc);color:#3e2128;border:0;font-weight:600}.btn.alt{background:var(--soft);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--soft);border-radius:20px;padding:2px 16px}
+.word{font:800 clamp(3.4rem,9vw,7rem)/1.1 Prata,serif;direction:ltr;text-align:right}.word i{font:italic 1em "Instrument Serif",serif;color:var(--acc)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.folder{position:relative;aspect-ratio:1.15;background:var(--dark);border-radius:30px;box-shadow:0 20px 40px #0003;direction:ltr}
+.fan img{position:absolute;width:46%;height:52%;object-fit:cover;left:27%;top:10%;border:6px solid #e2e0da;border-radius:14px;transform-origin:50% 120%;transform:rotate(calc(var(--i)*9deg)) translateX(calc(var(--i)*11%));transition:transform .5s}
+.folder:hover .fan img{transform:rotate(calc(var(--i)*13deg)) translateX(calc(var(--i)*19%)) translateY(-6%)}
+.front{position:absolute;inset:52% 0 0;background:var(--acc);color:#3e2128;border-radius:30px;display:grid;place-items:center;font:800 1.6rem Prata,serif}
+.star{position:absolute;width:96px;height:96px;background:var(--acc);color:#3e2128;display:grid;place-items:center;font-weight:800;z-index:2;clip-path:polygon(50% 0,60% 18%,79% 9%,79% 30%,100% 36%,84% 50%,100% 66%,79% 71%,80% 92%,60% 82%,50% 100%,39% 82%,19% 92%,20% 71%,0 65%,16% 50%,0 35%,21% 29%,20% 9%,40% 18%)}
+.folder .star{top:-30px;right:-6px}
+.reel{position:relative;width:min(100%,640px);margin:auto;aspect-ratio:1;direction:ltr}.reel>.star{top:3%;left:3%;z-index:0;width:130px;height:130px}
+.disc{position:absolute;inset:0;border-radius:50%;background:var(--soft);animation:spin 50s linear infinite;z-index:1}
+.tile{position:absolute;transform:translate(-50%,-50%)}.tile img{width:100%;height:100%;object-fit:cover;border:5px solid #e2e0da;border-radius:22px;animation:spin 50s linear infinite reverse;box-shadow:0 8px 20px #0003}
+.disc:hover,.disc:hover img{animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}
+.hub{position:absolute;inset:28%;border-radius:50%;background:var(--dark);color:#e2e0da;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:2;padding:10px;pointer-events:none}.hub b{font:700 clamp(.9rem,2.6vw,1.5rem) Prata,Amiri,serif;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0}.chips>*{border:0;background:var(--card);color:var(--ink);border-radius:30px;padding:6px 18px;box-shadow:0 3px 10px #0001}.chips .on{background:var(--acc);color:#3e2128}
+.board{background:var(--dark) radial-gradient(#b4c1ce33 1.5px,transparent 1.5px) 0 0/20px 20px;border-radius:36px;padding:24px 16px}
+.masonry{columns:3 260px;column-gap:20px}.shot{display:block;width:100%;break-inside:avoid;margin-bottom:20px;border:0;padding:8px;background:#e2e0da;border-radius:20px;box-shadow:0 10px 24px #0003;cursor:zoom-in}.shot img{width:100%;height:auto;border-radius:12px}
+.board .shot{transform:rotate(-1.6deg);transition:transform .3s}.board .shot:nth-child(2n){transform:rotate(1.4deg)}.board .shot:nth-child(3n){transform:rotate(-.6deg)}.board .shot:hover{transform:none}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}.box{background:#e2e0da;color:#3e2128;border-radius:28px;padding:26px;box-shadow:0 8px 24px #0001}.box h3{color:#3e2128}
+footer{background:var(--dark);color:#e2e0da;border-radius:36px 36px 0 0;text-align:center;padding:56px 18px calc(56px + env(safe-area-inset-bottom))}
+.cover{background:var(--card);padding:10px;border-radius:36px;box-shadow:0 12px 30px #0002;margin:12px 0 24px}.cover img{width:100%;height:auto;border-radius:28px}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.facts div,.sw{background:var(--card);border-radius:20px;padding:10px 20px}.facts small{display:block;color:var(--acct)}
+.sw{text-align:center;direction:ltr}.sw i{display:block;width:76px;height:54px;border-radius:14px;border:1px solid #0002}
+.desc{max-width:70ch;white-space:pre-line}dialog{border:0;background:none;max-width:96vw;max-height:94vh;margin:auto;cursor:zoom-out}dialog::backdrop{background:#000d}dialog img{max-width:96vw;max-height:92vh;border-radius:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.folder{margin-inline:14px}.fan img{border-width:4px}.masonry{columns:2 140px;column-gap:12px}.shot{padding:5px;border-radius:14px;margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.box,.shot,.facts div,.sw,.chips>*,.folder,.board,footer{border:1px solid #b4c1ce}.chips .on,.btn{color:#3e2128}:root[data-theme=dark] .btn.alt{color:#e2e0da;border:1px solid #b4c1ce}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px}.all{grid-column:1/-1}.about h3{border-bottom:2px solid #b4c1ce;padding-bottom:6px;margin-bottom:16px}.box ul+h3{margin-top:24px}.job{padding:14px 0;border-bottom:1px solid #b4c1ce}.job:last-child{border:0}
+.lv{display:grid;grid-template-columns:8.5em 1fr;gap:12px;align-items:center;margin:8px 0;text-align:left}.lv i{height:10px;border-radius:9px;background:#b4c1ce;overflow:hidden}.lv b{display:block;height:100%;background:#3e2128}
+.stack{display:flex;flex-direction:column;gap:22px}.stack .shot{margin:0}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.chips a{text-align:center;line-height:1.5}.chips small{display:block;font-size:.72em;opacity:.75}
+.fan img{height:auto;aspect-ratio:16/9;top:18%;object-fit:contain}.fan img,.cv,.cover img,.stack .shot img{border-radius:0}.cover,.stack .shot{border-radius:4px;padding:6px}
+#project .shot{padding:0;border-radius:0;overflow:visible}#project .shot img{border-radius:0}
+.tile img{border-radius:50%}
+:root[data-theme=dark]{--bg:#3e2128;--card:#3e2128;--ink:#b4c1ce;--pri:#b4c1ce;--dark:#b4c1ce;--soft:#3e2128;--acc:#b4c1ce;--acct:#b4c1ce}
+:root[data-theme=dark] .hub,:root[data-theme=dark] .folder,:root[data-theme=dark] .board,:root[data-theme=dark] footer{color:#3e2128}
+:root[data-theme=dark] .hub b{color:#3e2128}
+:root[data-theme=dark] .disc{border:2px solid #b4c1ce}
+:root[data-theme=dark] .front{background:#e2e0da}
+:root[data-theme=dark] .board{background-image:radial-gradient(#3e212844 1.5px,transparent 1.5px)}
+:root[data-theme=dark] .chips .on{background:#e2e0da}
+:root[data-theme=dark] .box{background:#3e2128;color:#b4c1ce}
+:root[data-theme=dark] .box h3{color:#b4c1ce}
+:root[data-theme=dark] .lv i{background:#e2e0da33}
+:root[data-theme=dark] .lv b{background:#b4c1ce}
+:root[data-theme=dark] footer .btn{background:#3e2128;color:#b4c1ce}
+.tile img{object-fit:cover;aspect-ratio:1;height:auto;border-width:4px}.hub{inset:31%}
+html,body{overflow-x:clip}.hero{overflow:clip;padding-top:40px}
+footer#contact{position:relative;direction:ltr;max-width:1160px;margin:32px auto 0;padding:0 0 env(safe-area-inset-bottom);background:none;border:0;border-radius:0}footer#contact>img{width:100%;height:auto}.hot{position:absolute;top:89%;height:7%}
+.reel>.star{background:#3e2128}:root[data-theme=dark] .reel>.star{background:#e2e0da}
+.tile .spin{display:block;position:relative;animation:spin 50s linear infinite reverse}.tile .spin img{animation:none}.disc:hover .spin{animation-play-state:paused}.tile b{position:absolute;top:0;left:0;width:2.3em;height:2.3em;border-radius:50%;display:grid;place-items:center;background:#3e2128;color:#e2e0da;border:2px solid #e2e0da;font:400 clamp(.8rem,2.4vw,1.15rem) Prata,serif}:root[data-theme=dark] .tile b{background:#b4c1ce;color:#3e2128}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#top"><img class="d" src="images/logo-burgundy.png" alt="Areen Alghamdi"><img class="l" src="images/logo.png" alt="Areen Alghamdi"></a>
+<nav class="row" style="margin:0;gap:16px"><a href="#projects">المشاريع</a><a href="#about">نبذة عني</a><a href="#contact">تواصل</a></nav><button id="theme" aria-label="تبديل المظهر">☾</button></div></header>
+<main class="wrap">
+<div id="home">
+<img class="cv" id="top" src="images/cover.jpg" width="1600" height="900" alt="Portfolio, Areen Alghamdi, Interior Designer, 2023-2026">
+<section class="hero"><div><span class="tag">[ 2026 ] · Interior Designer</span>
+<p>مصممة داخلية شغوفة بخلق مساحات تعكس هوية المكان وتلبي احتياجاته وتحكي قصته.<br>يمتد شغفي عبر المشاريع السكنية و التجارية، حيث أصمم حلولًا تجمع بين الجمال العملي والهوية المميزة.</p>
+<div class="row"><a class="btn" href="#projects">شاهد أعمالي</a><a class="btn alt" href="#contact">تواصل معي</a></div></div>
+<div class="folder"><div class="star">2026</div><div class="fan" id="fan"></div><div class="front">interior-folio 2026</div></div></section>
+<section id="projects"><h2>المشاريع</h2><div class="reel"><div class="star"></div><div class="disc" id="disc"></div><div class="hub"><b id="hub">PROJECTS</b><small>2026</small></div></div><div class="chips" id="chips"></div></section>
+<section id="posts"><div class="board"><div class="chips" id="filters" style="margin-top:0"></div><div class="masonry" id="wall"></div></div></section>
+<section id="about"><h2>نبذة عني</h2><div class="about">
+<div class="box all"><h3>اريـن الغامـدي - مصممـة داخـلية</h3><p>مصممة داخلية شغوفة بخلق مساحات تعكس هوية المكان وتلبي احتياجاته وتحكي قصته. يمتد شغفي عبر المشاريع السكنية و التجارية، حيث أصمم حلولًا تجمع بين الجمال العملي والهوية المميزة. أؤمن أن التصميم الداخلي ليس مجرد ترتيب أثاث أو اختيار ألوان، بل هو لغة تواصل بين الإنسان والمكان، وهو صناعة تجربة متكاملة تترك أثرًا في من يعيشها. أسعى دائمًا لاستكشاف الاتجاهات الحديثة ومواكبة الابتكارات في مجال التصميم، مما يدفعني للاستمرار في التعلم والتطور.</p></div>
+<div class="box all"><h3>الخبرة</h3>
+<p class="job"><b>مصممة داخلية | عمل حـر</b><br>2024- حتى الان<br>تصميم مساحات سكنية وتجارية من التخطيط إلى التنفيذ شاملا توزيع الأثاث والـMoodboards والمناظير ثلاثية الأبعاد واختيار المواد والتشطيبات</p>
+<p class="job"><b>اخصائي إدارة مشاريع | مجموعة صفر إلى ألف</b><br>يوليو 2026 - سبتمبر 2026 (دوام كامل)<br>إدارة مشاريع التصميم الداخلي من الجدولة إلى التسليم والتنسيق مع العملاء والفريق مع مراجعة المخرجات النهائية وزيارة الموقع والاشراف وضمان رضا العميل</p>
+<p class="job"><b>مصممة داخلية | شركة مــآب</b><br>نوفمبر 2025 - فبراير 2026 (تدريب عملي)<br>العمل على مشاريع سكنية وتجارية وإدارية وإعداد مخططات ورسومات تنفيذية وتطوير الافكار التصميمة وجداول الأثاث والخامات</p>
+<p class="job"><b>مصممة داخلية | شركة مهرة للمقاولات</b><br>فبراير - مايـو 2026 (تدريب ميداني)<br>المشاركة في تصميم مشاريع سكنية وتجارية وإدارية مع إعداد مخططات وجداول الكميات ومتابعة التنفيذ ميدانياً</p></div>
+<div class="box"><h3>التعليم الأكاديمي</h3><p><b>جامعة جدة 2022-2025</b><br>بكالوريوس في التصميم الداخلي، كلية التصاميم والفنون - مع مرتبة الشرف</p><h3>مهارات التصميم</h3><ul><li>التصميم والتخطيط</li><li>الرسومات الفنية والتنفيذية</li><li>التصميم ثلاثي الأبعاد والإظهار</li><li>إدارة وتنسيق المشاريع</li></ul></div>
+<div class="box"><h3>التراخيص والدورات</h3><ul><li>عضوية أخصائي في الهيئة السعودية للمهندسين</li><li>شهادة العمل الحر</li><li>شهادة معتمدة في اوتوكاد - اوتوديسك</li><li>دورة 3d ماكس اوتوديسك احترافية</li><li>دورة مبادئ التصميم الداخلي</li><li>دورة اختيار الألوان في تصميم المساكن</li><li>دورة صمم بذكاء لا بجهد أكبر: قائمة مرجعية من 5 خطوات لتصميم الجرافيك</li></ul></div>
+<div class="box"><h3>برامج التصميم</h3><div class="lv" dir="ltr"><span>Autocad</span><i role="img" aria-label="Autocad 93%"><b style="width:93%"></b></i></div><div class="lv" dir="ltr"><span>3d Max</span><i role="img" aria-label="3d Max 81%"><b style="width:81%"></b></i></div><div class="lv" dir="ltr"><span>Sketchup</span><i role="img" aria-label="Sketchup 87%"><b style="width:87%"></b></i></div><div class="lv" dir="ltr"><span>Corona</span><i role="img" aria-label="Corona 74%"><b style="width:74%"></b></i></div><div class="lv" dir="ltr"><span>Photoshop</span><i role="img" aria-label="Photoshop 80%"><b style="width:80%"></b></i></div><div class="lv" dir="ltr"><span>Revit</span><i role="img" aria-label="Revit 75%"><b style="width:75%"></b></i></div><div class="lv" dir="ltr"><span>D5 render</span><i role="img" aria-label="D5 render 47%"><b style="width:47%"></b></i></div></div>
+<div class="box"><h3>اللغـات</h3><div class="lv" dir="ltr"><span>اللغة العربية</span><i role="img" aria-label="اللغة العربية 100%"><b style="width:100%"></b></i></div><div class="lv" dir="ltr"><span>اللغة الانجليزية</span><i role="img" aria-label="اللغة الانجليزية 53%"><b style="width:53%"></b></i></div></div>
+</div></section>
+</div>
+<article id="project" hidden></article>
+</main>
+<footer id="contact"><img src="images/thankyou.jpg" width="1920" height="1080" alt="Thank you, Areen Alghamdi, Interior Designer, 2023-2026"><a class="hot" style="left:19.3%;width:9%" href="https://instagram.com/id.areen" aria-label="Instagram @id.areen"></a><a class="hot" style="left:33.5%;width:27.5%" href="mailto:areen.alghamdi22@gmail.com" aria-label="areen.alghamdi22@gmail.com"></a><a class="hot" style="left:67.5%;width:13%" href="tel:+966561162068" aria-label="+966 561162068"></a></footer>
+<dialog aria-label="تكبير الصورة"><img alt=""></dialog>
+<script>
+/* ===== المحتوى: عدّلي هنا ===== */
+const P=[
+{"id": "p1", "n": "", "ar": "إرث جـدة", "t": "مشروع التخرج", "loc": "", "area": "", "year": "2024", "services": "", "cover": "images/project1-cover.jpg", "thumb": "images/project1-thumb.jpg", "d": "الفكرة التصميمة:\nتصميم متحف يعكس تاريخ جدة ويهدف للحفاظ على التراث الثقافي للمدينة واستخدام المدرسة التفكيكية من خلال دمج العناصر والخامات التقليدية مع التصميمات الحديثة،\n\nتوزيع المخطط:\nجاء توزيع المتحف بأسلوب سردي متسلسل، تنظم فيه الأجنحة السبعة رحلة بصرية وزمنية عبر تاريخ جدة، ويعكس كل جناح روح حقبته من خلال المواد والألوان والإضاءة، ليعيش الزائر تجربة انتقال متكاملة عبر الزمن.", "g": ["images/project1-0.jpg", "images/project1-2.jpg", "images/project1-3.jpg", "images/project1-4.jpg", "images/project1-5.jpg", "images/project1-6.jpg", "images/project1-7.jpg", "images/project1-8.jpg"]},
+{"id": "p2", "n": "Madar", "ar": "مَـدار", "t": "مشروع تجاري", "loc": "", "area": "", "year": "2026", "services": "", "cover": "images/project2-cover.jpg", "thumb": "images/project2-thumb.jpg", "d": "الفكرة التصميمة:\nتصميم مساحة تجارية تعتمد على خلق انتقال تدريجي من صخب العالم الخارجي إلى بيئة داخلية هادئة ومنظمة، من خلال توظيف الألوان الطبيعية والخامات الدافئة والإضاءة المريحة، مع توزيع الفراغات بطريقة تحقق التوازن بين مناطق عرض وبيع المستلزمات الفنية، وورش العمل الإبداعية وركن القهوة. بما يعزز الشعور بالاحتواء والخصوصية، ويمنح الزائر تجربة مختلفة بعيدًا عن ضغوط الحياة اليومية", "g": ["images/project2-0.jpg", "images/project2-2.jpg", "images/project2-3.jpg", "images/project2-4.jpg", "images/project2-5.jpg", "images/project2-6.jpg", "images/project2-8.jpg"]},
+{"id": "p3", "n": "", "ar": "غرفة معيشة + غرفة نوم", "t": "مشاريع سكنية", "loc": "", "area": "", "year": "2025 - 2026", "services": "", "cover": "images/project3-cover.jpg", "thumb": "images/project3-thumb.jpg", "d": "غرفة معيشة:\nتصميم غرفة معيشة ومنطقة طعام باسلوب Modern Contemporary والتركيز على خلق تجربة معيشية متكاملة بحيث تكون منطقة الجلوس مرتبطة بصرياً ووظيفيًا مع طاولة الطعام بدون فواصل حادة مما يعزز الاحساس بالاتساع والانفتاح\n\nغرفة نوم:\nتصميم غرفة نوم فردية بطراز Quiet Modern تتجاوز وظيفة النوم لتستوعب عدة أنشطة داخل حيّز واحد. ينطلق التصميم من فكرة الغرفة بوصفها مساحة معيشة متعددة الاستخدامات، يُعاد فيها تنظيم الأنشطة اليومية للمستخدم في مناطق وظيفية متمايزة دون فواصل إنشائية.", "g": ["images/project3-0.jpg", "images/project3-2.jpg", "images/project3-3.jpg", "images/project3-4.jpg", "images/project3-5.jpg", "images/project3-6.jpg", "images/project3-7.jpg", "images/project3-8.jpg", "images/project3-9.jpg", "images/project3-10.jpg", "images/project3-11.jpg", "images/project3-12.jpg"]},
+{"id": "p4", "n": "Coastal blue", "ar": "Coastal blue", "t": "مشروع سياحي", "loc": "أملج", "area": "", "year": "2024", "services": "", "cover": "images/project4-cover.jpg", "thumb": "images/project4-thumb.jpg", "d": "الفكرة التصميمة:\nتصميم موتيل سياحي ومحطة توقف تعبر عن هوية المنطقة الساحلية لأملج بدمج العناصر التقليدية مع التصميم الحديث لخلق تجربة فريدة ومتوازنة بين الثقافة المحلية والتطلعات العصرية.", "g": ["images/project4-0.jpg", "images/project4-2.jpg", "images/project4-3.jpg", "images/project4-4.jpg", "images/project4-5.jpg", "images/project4-6.jpg"]},
+{"id": "p5", "n": "", "ar": "تصميم مكتب خاص", "t": "استديو عمل", "loc": "", "area": "", "year": "2025", "services": "", "cover": "images/project5-cover.jpg", "thumb": "images/project5-thumb.jpg", "d": "الفكرة التصميمة:\nتصميم مكتب مستقل يضم منطقة جلوس، يهدف الى توفير بيئة عمل مريحة وملهمة تدعم التركيز والإنتاجية وتوازن بين الرسمية والراحة، ويجمع التصميم بين الوظائف العملية للمكتب والمساحة المخصصة للجلوس مما يمنح المستخدم أجواء عمل مرنة تجمع بين الخصوصية والاسترخاء.", "g": ["images/project5-0.jpg", "images/project5-2.jpg", "images/project5-3.jpg", "images/project5-4.jpg", "images/project5-5.jpg"]},
+{"id": "p6", "n": "Arbian Establishment for Trade & Shipping", "ar": "المؤسسة العربية للتجارة والملاحة", "t": "مشروع إداري", "loc": "", "area": "", "year": "2025", "services": "", "cover": "images/project6-cover.jpg", "thumb": "images/project6-thumb.jpg", "d": "مؤسسة إدارية\nإعادة تصميم المؤسسة العربية للتجارة و الملاحة: منظمة تعمل على تسهيل الأنشطة التجارية والشحن في السعودية\n\nالفكرة التصميمة:\nاعتمد التصميم على توظيف الخطوط المستقيمة المستلهمة من خطوط الحاويات لتعكس الانضباط والتنظيم، مع إضافة الخطوط المنحنية المعبرة عن الأمواج لخلق توازن بصري وحركة انسيابية. تم اختيار اللون الأخضر للتعبير عن شعار الشركة وربطه بهوية المكان، إلى جانب اللون الأزرق المستلهم من الملاحة البحرية، لما له من دور في تعزيز الهدوء والتركيز على المهام، إضافةً إلى كونه لونا داعمًا للإنتاجية والإبداع", "g": ["images/project6-0.jpg", "images/project6-2.jpg", "images/project6-3.jpg", "images/project6-4.jpg", "images/project6-5.jpg", "images/project6-6.jpg"]}
+];
+const SP=[
+{"g": "إرث جـدة", "k": "images/project1-3.jpg"},
+{"g": "إرث جـدة", "k": "images/project1-5.jpg"},
+{"g": "إرث جـدة", "k": "images/project1-7.jpg"},
+{"g": "مَـدار", "k": "images/project2-3.jpg"},
+{"g": "مَـدار", "k": "images/project2-5.jpg"},
+{"g": "مَـدار", "k": "images/project2-8.jpg"},
+{"g": "غرفة معيشة + غرفة نوم", "k": "images/project3-4.jpg"},
+{"g": "غرفة معيشة + غرفة نوم", "k": "images/project3-6.jpg"},
+{"g": "غرفة معيشة + غرفة نوم", "k": "images/project3-8.jpg"},
+{"g": "غرفة معيشة + غرفة نوم", "k": "images/project3-9.jpg"},
+{"g": "Coastal blue", "k": "images/project4-4.jpg"},
+{"g": "Coastal blue", "k": "images/project4-5.jpg"},
+{"g": "Coastal blue", "k": "images/project4-6.jpg"},
+{"g": "تصميم مكتب خاص", "k": "images/project5-3.jpg"},
+{"g": "تصميم مكتب خاص", "k": "images/project5-4.jpg"},
+{"g": "تصميم مكتب خاص", "k": "images/project5-5.jpg"},
+{"g": "المؤسسة العربية للتجارة والملاحة", "k": "images/project6-4.jpg"},
+{"g": "المؤسسة العربية للتجارة والملاحة", "k": "images/project6-5.jpg"},
+{"g": "المؤسسة العربية للتجارة والملاحة", "k": "images/project6-6.jpg"}
+];
+/* ===== نهاية المحتوى ===== */
+const u=k=>(window.A||{})[k]||k;
+const $=s=>document.querySelector(s),img=(s,a='')=>`<img src="${u(s)}" alt="${a}" loading="lazy" decoding="async">`,shot=(k,a)=>`<button class="shot">${img(k,a)}</button>`;
+const fan=P.slice(-5);$('#fan').innerHTML=fan.map((p,i)=>`<img src="${u(p.cover)}" alt="${p.ar}" style="--i:${i-(fan.length-1)/2}">`).join('');
+const N=P.length,size=N<3?29:Math.min(29,70*Math.sin(Math.PI/N)/1.15);
+$('#disc').innerHTML=P.map((p,i)=>{const a=i/N*2*Math.PI-Math.PI/2;return `<a class="tile" href="#${p.id}" aria-label="${p.ar}" data-n="${p.ar}" style="left:${50+35*Math.cos(a)}%;top:${50+35*Math.sin(a)}%;width:${size}%;aspect-ratio:1"><span class="spin">${img(p.thumb||p.cover)}<b>${String(i+1).padStart(2,"0")}</b></span></a>`}).join('');
+$('#chips').innerHTML=P.map(p=>`<a href="#${p.id}" data-n="${p.ar}">${p.ar}<small>${p.t} · ${p.year}</small></a>`).join('');
+for(const e of document.querySelectorAll('[data-n]')){for(const v of['mouseenter','focus'])e.addEventListener(v,()=>$('#hub').textContent=e.dataset.n);for(const v of['mouseleave','blur'])e.addEventListener(v,()=>$('#hub').textContent='PROJECTS')}
+const cats=[...new Set([...P.map(p=>p.ar),...SP.map(s=>s.g)])].filter(c=>SP.some(s=>s.g==c));
+function wall(c){$('#filters').innerHTML=['الكل',...cats].map(x=>`<button class="${x==c?'on':''}" data-f="${x}">${x}</button>`).join('');$('#wall').innerHTML=SP.filter(s=>c=='الكل'||s.g==c).map(s=>shot(s.k,s.g)).join('')}
+wall('الكل');
+function route(){const h=location.hash.slice(1),i=P.findIndex(p=>p.id==h),on=i>=0;$('#home').hidden=on;$('#project').hidden=!on;
+if(!on){const t=h&&document.getElementById(h);t?t.scrollIntoView():scrollTo(0,0);return}
+const p=P[i];
+$('#project').innerHTML=`<section aria-label="${p.ar}"><a href="#projects">→ رجوع للمشاريع</a><div class="stack" style="margin-top:14px">${p.g.map(k=>shot(k,p.ar)).join('')}</div><div class="row" style="justify-content:center;margin-top:30px"><a class="btn alt" href="#projects">كل المشاريع</a><a class="btn" href="#${P[(i+1)%N].id}">المشروع التالي</a></div></section>`;scrollTo({top:0,behavior:'instant'})}
+addEventListener('hashchange',route);route();
+const dlg=$('dialog');dlg.onclick=()=>dlg.close();
+document.addEventListener('click',e=>{const f=e.target.closest('[data-f]'),s=e.target.closest('.shot');if(f)wall(f.dataset.f);if(s){dlg.firstChild.src=s.firstChild.src;dlg.showModal()}});
+function theme(t){document.documentElement.dataset.theme=t;$('#theme').textContent=t=='dark'?'☀':'☾'}
+try{theme(localStorage.getItem('theme')||'light')}catch(e){theme('light')}
+$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme=='dark'?'light':'dark';theme(t);try{localStorage.setItem('theme',t)}catch(e){}};
+</script>
+</body></html>
